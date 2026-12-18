@@ -1026,7 +1026,7 @@ html[lang=en] .mast .brand{font-size:clamp(24px,2.8vw,31px)}
  .book-nav{padding-top:env(safe-area-inset-top,0px)}
  #reader .countdown{text-align:center;margin:8px auto clamp(36px,5vw,55px);padding:0 12px;color:#ffe39d}
  .time-label{font:500 clamp(21px,2.7vw,28px)/1.2 var(--serif)}
- .time-label .en{font:600 11px/1.4 var(--ui);letter-spacing:.21em;text-transform:uppercase;vertical-align:middle}
+ .time-label [lang=en]{font:600 11px/1.4 var(--ui);letter-spacing:.21em;text-transform:uppercase;vertical-align:middle}
  .time-label:before,.time-label:after{content:"";display:inline-block;vertical-align:middle;height:1px;background:linear-gradient(90deg,transparent,#d1ad6c);width:min(8vw,45px);margin:0 10px}
  .time-label:after{transform:rotate(180deg)}
  .time-row{display:flex;justify-content:center;max-width:465px;margin:12px auto 0}
@@ -1087,7 +1087,7 @@ html[lang=en] .mast .brand{font-size:clamp(24px,2.8vw,31px)}
  .book-nav .sound{width:31px;height:31px}
  .book-nav .shell .back-link{gap:2px}
  .cover-type .names,html[lang=en] .cover-type .names{font-size:min(13.6vw,7.52vh)}
- .time-label .en{font-size:10px}
+ .time-label [lang=en]{font-size:10px}
 }
 @media screen and (max-height:670px){
  .on-cover .mast .brand{font-size:21px}

@@ -78,6 +78,7 @@ function createScratchSeal(button, foil, isSealed, reveal, motion) {
   let gu=true,pointer=null,previous=null,checkFrame=0,moved=false,downX=0,downY=0;
 
   // Paint the demonstration separately so only real rubbing can uncover the date.
+  const instruction=button.querySelector('.foil-instruction').textContent;
   const preview=button.querySelector('#scratch-preview');
   const brush=preview.getContext('2d');
   let hintTimer=0,hintFrame=0,started=false;
@@ -236,9 +237,9 @@ function createScratchSeal(button, foil, isSealed, reveal, motion) {
     const labelX=W/2;
     const labelWidth=W-85;
     ink.textAlign='center';ink.textBaseline='middle';
-    const labels=[gu?'લગ્નની તારીખ':'Wedding date',gu?'અહીં હળવેથી ઘસો':'Scratch to reveal'];
+    const labels=[gu?'લગ્નની તારીખ':'Wedding date',instruction];
     for(let i=0;i<labels.length;i++){
-      ink.font=i===0?(gu?'600 26px Rasa, serif':'600 26px Cormorant, Georgia, serif'):(gu?'500 12px CardSans, sans-serif':'500 11.5px DM, Arial, sans-serif');
+      ink.font=i===0?(gu?'600 26px Rasa, serif':'600 26px Cormorant, Georgia, serif'):'500 11.5px DM, Arial, sans-serif';
       const y=i===0?(gu?24:23):47;
       ink.fillStyle='rgba(255,245,205,.91)';ink.fillText(labels[i],labelX,y+1,labelWidth);
       ink.fillStyle='#563c29';ink.fillText(labels[i],labelX,y,labelWidth);
@@ -361,7 +362,6 @@ function createScratchSeal(button, foil, isSealed, reveal, motion) {
     stop(){stop();cancelHint();},
     setLanguage(value){
       gu=value;
-      button.setAttribute('aria-label',gu?'લગ્નની તારીખ જોવા અહીં ઘસો':'Scratch to reveal the wedding date');
       paint();
     }
   };
