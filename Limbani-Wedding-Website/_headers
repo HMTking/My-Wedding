@@ -1,0 +1,17 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  X-Frame-Options: SAMEORIGIN
+  X-Robots-Tag: noindex, noarchive
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'self'
+/assets/art/*
+  Cache-Control: public, max-age=86400
+/assets/type/*
+  Cache-Control: public, max-age=604800
+/assets/flight/*
+  Cache-Control: public, max-age=604800
+/assets/sound/*
+  Cache-Control: public, max-age=86400
+/assets/motion/*
+  Cache-Control: public, max-age=86400
